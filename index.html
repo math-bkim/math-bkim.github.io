@@ -3,23 +3,145 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Under Construction</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: system-ui, sans-serif;
-      text-align: center;
-    }
-  </style>
+  <title>Byungchan Kim</title>
+  <meta name="description" content="Homepage of Byungchan Kim, Professor in the School of Natural Sciences at Seoul National University of Science and Technology.">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
 </head>
 <body>
-  <main>
-    <h1>Under Construction.</h1>
-    <p>Coming Soon.</p>
-  </main>
+
+<!--
+  여기부터 header가 끝나는 곳까지는 네 파일(index, cv, publications, activities)이 똑같다.
+  메뉴를 바꾸면 네 파일을 모두 고친다.
+  aria-current="page"는 지금 페이지를 가리키는 메뉴 링크 하나에만 붙인다.
+-->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="site-title" href="index.html">Byungchan Kim</a>
+    <nav class="site-nav" aria-label="Site">
+      <ul role="list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="activities.html">Activities</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="theme-toggle" id="theme-toggle" role="switch" aria-checked="true" hidden>
+      <span class="theme-toggle-label">Dark mode</span>
+      <span class="theme-toggle-state" aria-hidden="true">On</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="container" tabindex="-1">
+  <div class="home">
+
+    <div class="home-text">
+      <h1>Byungchan Kim</h1>
+      <p class="affiliation">
+        Professor<br>
+        <a href="http://liberal.seoultech.ac.kr/">School of Natural Sciences</a><br>
+        <a href="http://www.seoultech.ac.kr/">Seoul National University of Science and Technology</a>
+      </p>
+
+      <h2>Research Interests</h2>
+      <p>q-series and related topics</p>
+      <p><a href="https://mathscinet.ams.org/mathscinet/search/author.html?mrauthid=847992">MathSciNet profile</a></p>
+    </div>
+
+    <!--
+      홈 화면 그림: 실베스터의 일대일대응(Sylvester's bijection).
+      위에서부터 차례로, 홀수 부분으로의 분할 7 + 5 + 3 + 3 + 1 의 영 다이어그램,
+      같은 행들을 가운데 칸이 한 줄에 오도록 옆으로 민 그림,
+      서로 다른 부분으로의 분할 8 + 6 + 4 + 1 의 영 다이어그램이다.
+      가장 큰 부분 8이 되는 칸 8개를 세 그림 모두에서 링크색으로 칠했다.
+      가운데 그림에서는 가운데 열과 첫 행의 오른쪽 절반이 그 칸들이다.
+      선은 글자색, 칠한 칸은 링크색을 따라가므로 어두운 모드와 밝은 모드에 저절로 맞는다.
+      스크린리더가 그림을 건너뛰게 하려면 svg의 role과 aria-label을 지우고 aria-hidden="true"를 넣는다.
+    -->
+    <figure class="home-figure">
+      <svg class="diagram" role="img" aria-label="Sylvester's bijection shown with three Young diagrams, from top to bottom: the partition 7 + 5 + 3 + 3 + 1 into odd parts; the same rows centered on a vertical axis; and the partition 8 + 6 + 4 + 1 into distinct parts. The 8 cells that become the largest part, 8, are highlighted in each diagram." viewBox="0 0 352 732" xmlns="http://www.w3.org/2000/svg">
+        <!-- 위: 홀수 부분으로의 분할 7 + 5 + 3 + 3 + 1 -->
+        <g>
+          <rect class="cell" x="3" y="3" width="38" height="38" rx="4"/>
+          <rect class="cell" x="47" y="3" width="38" height="38" rx="4"/>
+          <rect class="cell" x="91" y="3" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="135" y="3" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="179" y="3" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="223" y="3" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="267" y="3" width="38" height="38" rx="4"/>
+          <rect class="cell" x="3" y="47" width="38" height="38" rx="4"/>
+          <rect class="cell" x="47" y="47" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="91" y="47" width="38" height="38" rx="4"/>
+          <rect class="cell" x="135" y="47" width="38" height="38" rx="4"/>
+          <rect class="cell" x="179" y="47" width="38" height="38" rx="4"/>
+          <rect class="cell" x="3" y="91" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="47" y="91" width="38" height="38" rx="4"/>
+          <rect class="cell" x="91" y="91" width="38" height="38" rx="4"/>
+          <rect class="cell" x="3" y="135" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="47" y="135" width="38" height="38" rx="4"/>
+          <rect class="cell" x="91" y="135" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="3" y="179" width="38" height="38" rx="4"/>
+        </g>
+        <path class="arrow" d="M176 233 V263 M166 253 L176 265 L186 253"/>
+        <!-- 가운데: 같은 행들을 가운데 칸에 맞춰 놓은 그림 -->
+        <g>
+          <rect class="cell" x="3" y="281" width="38" height="38" rx="4"/>
+          <rect class="cell" x="47" y="281" width="38" height="38" rx="4"/>
+          <rect class="cell" x="91" y="281" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="135" y="281" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="179" y="281" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="223" y="281" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="267" y="281" width="38" height="38" rx="4"/>
+          <rect class="cell" x="47" y="325" width="38" height="38" rx="4"/>
+          <rect class="cell" x="91" y="325" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="135" y="325" width="38" height="38" rx="4"/>
+          <rect class="cell" x="179" y="325" width="38" height="38" rx="4"/>
+          <rect class="cell" x="223" y="325" width="38" height="38" rx="4"/>
+          <rect class="cell" x="91" y="369" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="135" y="369" width="38" height="38" rx="4"/>
+          <rect class="cell" x="179" y="369" width="38" height="38" rx="4"/>
+          <rect class="cell" x="91" y="413" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="135" y="413" width="38" height="38" rx="4"/>
+          <rect class="cell" x="179" y="413" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="135" y="457" width="38" height="38" rx="4"/>
+        </g>
+        <path class="arrow" d="M176 511 V541 M166 531 L176 543 L186 531"/>
+        <!-- 아래: 서로 다른 부분으로의 분할 8 + 6 + 4 + 1 -->
+        <g>
+          <rect class="cell hook" x="3" y="559" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="47" y="559" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="91" y="559" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="135" y="559" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="179" y="559" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="223" y="559" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="267" y="559" width="38" height="38" rx="4"/>
+          <rect class="cell hook" x="311" y="559" width="38" height="38" rx="4"/>
+          <rect class="cell" x="3" y="603" width="38" height="38" rx="4"/>
+          <rect class="cell" x="47" y="603" width="38" height="38" rx="4"/>
+          <rect class="cell" x="91" y="603" width="38" height="38" rx="4"/>
+          <rect class="cell" x="135" y="603" width="38" height="38" rx="4"/>
+          <rect class="cell" x="179" y="603" width="38" height="38" rx="4"/>
+          <rect class="cell" x="223" y="603" width="38" height="38" rx="4"/>
+          <rect class="cell" x="3" y="647" width="38" height="38" rx="4"/>
+          <rect class="cell" x="47" y="647" width="38" height="38" rx="4"/>
+          <rect class="cell" x="91" y="647" width="38" height="38" rx="4"/>
+          <rect class="cell" x="135" y="647" width="38" height="38" rx="4"/>
+          <rect class="cell" x="3" y="691" width="38" height="38" rx="4"/>
+        </g>
+      </svg>
+    </figure>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Byungchan Kim, School of Natural Sciences, Seoul National University of Science and Technology</p>
+  </div>
+</footer>
+
 </body>
 </html>

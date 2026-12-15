@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publications - Byungchan Kim</title>
+  <meta name="description" content="Preprints and published papers of Byungchan Kim, listed by year.">
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+
+<!--
+  여기부터 header가 끝나는 곳까지는 네 파일(index, cv, publications, activities)이 똑같다.
+  메뉴를 바꾸면 네 파일을 모두 고친다.
+  aria-current="page"는 지금 페이지를 가리키는 메뉴 링크 하나에만 붙인다.
+-->
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="site-title" href="index.html">Byungchan Kim</a>
+    <nav class="site-nav" aria-label="Site">
+      <ul role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="publications.html" aria-current="page">Publications</a></li>
+        <li><a href="activities.html">Activities</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="theme-toggle" id="theme-toggle" role="switch" aria-checked="true" hidden>
+      <span class="theme-toggle-label">Dark mode</span>
+      <span class="theme-toggle-state" aria-hidden="true">On</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="container" tabindex="-1">
+  <div class="page">
+
+    <h1>Publications</h1>
+
+    <!--
+      새 논문을 추가하는 방법
+      1. 출판 전 논문은 Preprints 목록에 li 한 줄을 추가한다.
+      2. 출판된 논문은 Published Papers에서 해당 연도 목록의 맨 위에 li 한 줄을 추가한다.
+         번호는 지금 가장 큰 번호에 1을 더한다.
+         새 연도라면 가장 최근 연도 위에 h3 제목과 ul 목록을 새로 만든다.
+      3. 형식은 다른 줄을 복사해 고치면 된다. cite 안이 논문 제목(기울임), b 안이 학술지 이름(굵게)이다.
+      4. arXiv 링크는 다른 항목의 a 요소를 복사해 주소와 제목 두 곳을 바꾼다.
+         visually-hidden 안의 제목은 화면에 보이지 않고 스크린리더에만 읽힌다.
+    -->
+
+    <h2>Preprints</h2>
+    <ul>
+      <li><cite>On partitions with a fixed second perimeter and Fibonacci numbers</cite> (with Eunmi Kim).</li>
+      <li><cite>Moments of partition statistics, Bell polynomials and Eisenstein-type series</cite> (with Soon-Yi Kang and Chanhee Lee). <a href="https://arxiv.org/abs/2605.30801">arXiv<span class="visually-hidden">: Moments of partition statistics, Bell polynomials and Eisenstein-type series</span></a></li>
+      <li><cite>Generating functions and sign conjectures for fixed perimeter partitions</cite> (with Kathrin Bringmann and Eunmi Kim).</li>
+      <li><cite>Inequalities for the number of t-hooks in two partition classes arising from sum-product identities</cite> (with Aritram Dhar, Eunmi Kim, and Ae Ja Yee). <a href="https://arxiv.org/abs/2603.01112">arXiv<span class="visually-hidden">: Inequalities for the number of t-hooks in two partition classes arising from sum-product identities</span></a></li>
+    </ul>
+
+    <h2>Published Papers</h2>
+
+    <h3 id="y2026">2026</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">83.</span> <cite>A computational approach to square Graham partitions</cite> (with Eunmi Kim and Yoon Kyung Park), <b>Experimental Mathematics</b> 35 (2026), 492–500.</li>
+      <li><span class="num">82.</span> <cite>Moments for restricted sum of reciprocal parts of partitions</cite> (with Eunmi Kim), <b>The Electronic Journal of Combinatorics</b> 33 (2026), #P3.11.</li>
+      <li><span class="num">81.</span> <cite>Inequalities on the total number of t-hooks of partitions</cite> (with Hyunsoo Cho, Eunmi Kim, and Ae Ja Yee), <b>European Journal of Combinatorics</b> 136 (2026), Article 104390.</li>
+      <li><span class="num">80.</span> <cite>On the first and second moments of parity bias in integer partitions</cite>, <b>Bulletin of the Korean Mathematical Society</b> 63 (2026), 829–839.</li>
+      <li><span class="num">79.</span> <cite>On the distribution of a restricted parity excess</cite> (with Eunmi Kim), <b>Results in Mathematics</b> 81 (2026), Article Number 98.</li>
+      <li><span class="num">78.</span> <cite>Improved asymptotics for moments of reciprocal sums for partitions into distinct parts</cite> (with Kathrin Bringmann and Eunmi Kim), <b>Journal of Combinatorial Theory, Series A</b> 219 (2026), Paper No. 106119, 31 pp. <a href="https://arxiv.org/abs/2412.02534">arXiv<span class="visually-hidden">: Improved asymptotics for moments of reciprocal sums for partitions into distinct parts</span></a></li>
+    </ul>
+
+    <h3 id="y2025">2025</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">77.</span> <cite>On the distribution of t-hooks of doubled distinct partitions</cite> (with Hyunsoo Cho, Eunmi Kim, and Ae Ja Yee), <b>Advances in Applied Mathematics</b> 171 (2025), Paper No. 102958, 36 pp. <a href="https://arxiv.org/abs/2503.12040">arXiv<span class="visually-hidden">: On the distribution of t-hooks of doubled distinct partitions</span></a></li>
+      <li><span class="num">76.</span> <cite>Modularity of moments of reciprocal sums for partitions into distinct parts</cite> (with Kathrin Bringmann and Eunmi Kim), <b>Research in the Mathematical Sciences</b> 12 (2025), Paper No. 55, 15 pp. <a href="https://arxiv.org/abs/2504.07644">arXiv<span class="visually-hidden">: Modularity of moments of reciprocal sums for partitions into distinct parts</span></a></li>
+      <li><span class="num">75.</span> <cite>Distributions of reciprocal sums of parts in integer partitions</cite> (with Eunmi Kim), <b>Journal of Combinatorial Theory, Series A</b> 211 (2025), 105982, 25 pp.</li>
+      <li><span class="num">74.</span> <cite>q-Laguerre polynomials and partitions with inequality conditions</cite> (with Eunmi Kim), <b>The Ramanujan Journal</b> 66 (2025), Article no. 57, 12 pp.</li>
+    </ul>
+
+    <h3 id="y2024">2024</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">73.</span> <cite>Partitions weighted by the number of two types of parts</cite> (with Eunmi Kim), <b>Bulletin of the Korean Mathematical Society</b> 61 (2024), 1677–1684.</li>
+      <li><span class="num">72.</span> <cite>Alder-type partition inequality at the general level</cite> (with Haein Cho and Soon-Yi Kang), <b>Discrete Mathematics</b> 347 (2024), Paper No. 114157, 11 pp. <a href="https://arxiv.org/abs/2307.14048">arXiv<span class="visually-hidden">: Alder-type partition inequality at the general level</span></a></li>
+      <li><span class="num">71.</span> <cite>Multi-partition analogue of q-binomial coefficients</cite> (with Hayan Nam and Myungjun Yu), <b>International Journal of Number Theory</b> 20 (2024), 1327–1351.</li>
+      <li><span class="num">70.</span> <cite>On the number of equivalence classes of bi-partitions arising from the color change</cite>, <b>Communications of the Korean Mathematical Society</b> 39 (2024), No. 2, 345–352.</li>
+      <li><span class="num">69.</span> <cite>Parity bias for the partitions with bounded number of appearances of the part of size 1</cite> (with Eunmi Kim), <b>The Ramanujan Journal</b> 63 (2024), 657–671.</li>
+    </ul>
+
+    <h3 id="y2023">2023</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">68.</span> <cite>On Graham partitions twisted by the Legendre symbol</cite> (with team SQUARE), <b>Open Mathematics</b> 21(1) (2023), 20230134.</li>
+      <li><span class="num">67.</span> <cite>Asymptotics and sign patterns for coefficients in expansions of Habiro elements</cite> (with Ankush Goswami, Abhash Jha, and Robert Osburn), <b>Mathematische Zeitschrift</b> 304 (2023), no. 4, Article No. 57.</li>
+      <li><span class="num">66.</span> <cite>Refined Parity Biases in Integer Partitions</cite> (with Eunmi Kim), <b>Discrete Mathematics</b> 346 (2023), Paper No. 113308.</li>
+    </ul>
+
+    <h3 id="y2022">2022</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">65.</span> <cite>On the existence of Graham partitions with congruence conditions</cite> (with Ji Young Kim, Chong Gyu Lee, Sang June Lee, and Poo-Sung Park), <b>Bulletin of the Korean Mathematical Society</b> 59 (2022), 15–25.</li>
+    </ul>
+
+    <h3 id="y2021">2021</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">64.</span> <cite>A survey on t-core partitions</cite> (with Hyunsoo Cho, Hayan Nam, and Jaebum Sohn), <b>Hardy-Ramanujan Journal</b> 44 (2021), 81–101.</li>
+      <li><span class="num">63.</span> <cite>Biases in integer partitions</cite> (with Eunmi Kim), <b>Bulletin of the Australian Mathematical Society</b> 104 (2021), 177–186.</li>
+      <li><span class="num">62.</span> <cite>Multiplicative functions additive on polygonal numbers</cite> (with Ji Young Kim, Chong Gyu Lee, and Poo-Sung Park), <b>Aequationes Mathematicae</b> 95 (2021), no. 4, 601–621.</li>
+      <li><span class="num">61.</span> <cite>On the number of equivalence classes arising from partition involutions II</cite> (with Jisun Huh), <b>Discrete Mathematics</b> 344 (2021), no. 7, 112410.</li>
+      <li><span class="num">60.</span> <cite>A reinforcement learning based algorithm to find a triangular Graham partition</cite>, <b>Hardy-Ramanujan Journal</b> 43 (2021), 91–98.</li>
+      <li><span class="num">59.</span> <cite>On weighted overpartitions related to some q-series in Ramanujan's lost notebook</cite> (with Eunmi Kim and Jeremy Lovejoy), <b>International Journal of Number Theory</b> 17 (2021), no. 3, 603–619.</li>
+    </ul>
+
+    <h3 id="y2020">2020</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">58.</span> <cite>Arithmetic properties of triangular partitions</cite>, <b>Korean Journal of Mathematics</b> 28 (2020), No. 4, 791–802.</li>
+      <li><span class="num">57.</span> <cite>Parity bias in Partitions</cite> (with Eunmi Kim and Jeremy Lovejoy), <b>European Journal of Combinatorics</b> 89 (2020), 103159, 19 pp.</li>
+      <li><span class="num">56.</span> <cite>On the number of equivalence classes arising from partition involutions</cite> (with Jisun Huh), <b>International Journal of Number Theory</b> 16 (2020), no. 5, 925–939.</li>
+    </ul>
+
+    <h3 id="y2019">2019</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">55.</span> <cite>Dissections of strange q-series</cite> (with Scott Ahlgren and Jeremy Lovejoy), <b>Annals of Combinatorics</b> 23 (2019), 427–442.</li>
+      <li><span class="num">54.</span> <cite>Pairs of eta-quotients with dual weights and their applications</cite> (with Dohoon Choi and Subong Lim), <b>Advances in Mathematics</b> 355 (2019), 106779, 51 pp.</li>
+      <li><span class="num">53.</span> <cite>On the partitions into squares whose reciprocal sum is one</cite> (with Ji Young Kim, Chong Gyu Lee, and Poo-Sung Park), <b>Publicationes Mathematicae Debrecen</b> 95 (2019), 243–247.</li>
+      <li><span class="num">52.</span> <cite>Asymptotics on certain double series in Eulerian form</cite> (with Eunmi Kim), <b>International Journal of Number Theory</b> 15 (2019), 1009–1021.</li>
+      <li><span class="num">51.</span> <cite>On an involution on partitions with crank 0</cite>, <b>East Asian Mathematical Journal</b> 35 (2019), 9–15.</li>
+    </ul>
+
+    <h3 id="y2018">2018</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">50.</span> <cite>On the crank function of cubic partition pairs</cite> (with Pee Choon Toh), <b>Annals of Combinatorics</b> 22 (2018), no. 4, 803–818.</li>
+      <li><span class="num">49.</span> <cite>On Some double-sum false theta series</cite> (with Song Heng Chan), <b>Journal of Number Theory</b> 190 (2018), 40–55.</li>
+      <li><span class="num">48.</span> <cite>Ramanujan-type partial theta identities and conjugate Bailey pairs, II. Multisums</cite> (with Jeremy Lovejoy), <b>The Ramanujan Journal</b> 46 (2018), 743–764.</li>
+      <li><span class="num">47.</span> <cite>An overpartition analogue of q-binomial coefficients, II: combinatorial proofs and (q,t)-log concavity</cite> (with Jehanne Dousse), <b>Journal of Combinatorial Theory, Series A</b> 158 (2018), 228–253.</li>
+      <li><span class="num">46.</span> <cite>Congruences for a mock modular form on SL2(Z) and the smallest parts function</cite> (with Scott Ahlgren), <b>Journal of Number Theory</b> 189 (2018), 81–89.</li>
+      <li><span class="num">45.</span> <cite>Polygonal partitions</cite>, <b>Korean Journal of Mathematics</b> 26 (2018), 167–174.</li>
+      <li><span class="num">44.</span> <cite>Multiplicative functions additive on generalized pentagonal numbers</cite> (with Ji Young Kim, Chong Gyu Lee, and Poo-Sung Park), <b>Comptes Rendus Mathématique</b> 356 (2018), 125–128.</li>
+      <li><span class="num">43.</span> <cite>On spt-crank type functions</cite> (with Min-Joo Jang), <b>The Ramanujan Journal</b> 45 (2018), 211–225.</li>
+    </ul>
+
+    <h3 id="y2017">2017</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">42.</span> <cite>Group Actions on Partitions</cite>, <b>The Electronic Journal of Combinatorics</b> 24 (2017), #P3.58.</li>
+      <li><span class="num">41.</span> <cite>Overpartitions into distinct parts without short sequences</cite> (with Youn-Seo Choi and Jeremy Lovejoy), <b>Journal of Number Theory</b> 175 (2017), 117–133.</li>
+      <li><span class="num">40.</span> <cite>Partial indefinite theta identities</cite> (with Jeremy Lovejoy), <b>Journal of the Australian Mathematical Society</b> 102 (2017), 255–289.</li>
+      <li><span class="num">39.</span> <cite>An overpartition analogue of q-binomial coefficients</cite> (with Jehanne Dousse), <b>The Ramanujan Journal</b> 42 (2017), 267–283.</li>
+    </ul>
+
+    <h3 id="y2016">2016</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">38.</span> <cite>On the asymptotic distribution of cranks and ranks of cubic partitions</cite> (with Eunmi Kim and Hayan Nam), <b>Journal of Mathematical Analysis and Applications</b> 443 (2016), 1095–1109.</li>
+      <li><span class="num">37.</span> <cite>Combinatorial proof of a partial theta function identity of Warnaar</cite> (with Kathy Ji and Jang Soo Kim), <b>International Journal of Number Theory</b> 12 (2016), 1475–1482.</li>
+      <li><span class="num">36.</span> <cite>Odd-balanced unimodal sequences and related functions: parity, mock modularity and quantum modularity</cite> (with Subong Lim and Jeremy Lovejoy), <b>Proceedings of the American Mathematical Society</b> 144 (2016), 3687–3700.</li>
+      <li><span class="num">35.</span> <cite>L-series for vector-valued modular forms</cite> (with Subong Lim), <b>Taiwanese Journal of Mathematics</b> 20 (2016), 705–722.</li>
+      <li><span class="num">34.</span> <cite>The first positive rank and crank moments for overpartitions</cite> (with George Andrews, Song Heng Chan, and Robert Osburn), <b>Annals of Combinatorics</b> 20 (2016), 193–207.</li>
+      <li><span class="num">33.</span> <cite>On the asymptotic behavior of unimodal rank generating functions</cite> (with Kathrin Bringmann), <b>Journal of Mathematical Analysis and Applications</b> 435 (2016), 627–645.</li>
+      <li><span class="num">32.</span> <cite>A remark on tail distributions of partition rank and crank</cite>, <b>Bulletin of the Australian Mathematical Society</b> 93 (2016), 31–36.</li>
+    </ul>
+
+    <h3 id="y2015">2015</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">31.</span> <cite>Cubic partition pairs weighted by the parity of the crank</cite>, <b>Korean Journal of Mathematics</b> 23 (2015), No. 4, pp. 637–642.</li>
+      <li><span class="num">30.</span> <cite>Ramanujan-type partial theta identities and rank differences for special unimodal sequences</cite> (with Jeremy Lovejoy), <b>Annals of Combinatorics</b> 19 (2015), 705–733.</li>
+      <li><span class="num">29.</span> <cite>Dissections of a “strange” function</cite> (with Scott Ahlgren), <b>International Journal of Number Theory</b> 11 (2015), 1557–1562.</li>
+      <li><span class="num">28.</span> <cite>On asymptotic formulas for certain q-series involving partial theta functions</cite> (with Sihun Jo), <b>Proceedings of the American Mathematical Society</b> 143 (2015), 3253–3263.</li>
+      <li><span class="num">27.</span> <cite>Asymptotics for q-expansions involving partial theta functions</cite> (with Eunmi Kim and Jeehyeon Seo), <b>Discrete Mathematics</b> 338 (2015), 180–189.</li>
+      <li><span class="num">26.</span> <cite>Mock theta functions and weakly holomorphic modular forms modulo 2 and 3</cite> (with Scott Ahlgren), <b>Mathematical Proceedings of the Cambridge Philosophical Society</b> 158 (2015), 111–129.</li>
+    </ul>
+
+    <h3 id="y2014">2014</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">25.</span> <cite>On a conjecture of Soon-Yi Kang on a certain partition rank difference</cite> (with Hayan Nam), <b>The Ramanujan Journal</b> 35 (2014), 467–477.</li>
+      <li><span class="num">24.</span> <cite>On the subpartitions of the ordinary partitions, II</cite> (with Eunmi Kim), <b>The Electronic Journal of Combinatorics</b> 21 (2014), P4.21.</li>
+      <li><span class="num">23.</span> <cite>Mock modular grids and Hecke relations for mock modular forms</cite> (with Scott Ahlgren), <b>Forum Mathematicum</b> 26 (2014), 1261–1287.</li>
+      <li><span class="num">22.</span> <cite>The rank of a unimodal sequence and a partial theta identity of Ramanujan</cite> (with Jeremy Lovejoy), <b>International Journal of Number Theory</b> 10 (2014), 1081–1098.</li>
+      <li><span class="num">21.</span> <cite>On the number of even and odd strings along the overpartitions of n</cite> (with Eunmi Kim and Jeehyeon Seo), <b>Archiv der Mathematik</b> 102 (2014), 357–368.</li>
+      <li><span class="num">20.</span> <cite>Eichler integrals and harmonic weak Maass forms</cite> (with Dohoon Choi and Subong Lim), <b>Journal of Mathematical Analysis and Applications</b> 411 (2014), 429–441.</li>
+      <li><span class="num">19.</span> <cite>Explicit bounds for the number of p-core partitions</cite> (with Jeremy Rouse), <b>Transactions of the American Mathematical Society</b> 366 (2014), 875–902.</li>
+    </ul>
+
+    <h3 id="y2013">2013</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">18.</span> <cite>Sign-periodicity of traces of singular moduli</cite> (with Dohoon Choi and Subong Lim), <b>Mathematics (MDPI)</b> 2013, 1(4), 111–118.</li>
+      <li><span class="num">17.</span> <cite>Euler products in Ramanujan's lost notebook</cite> (with Bruce Berndt and Kenneth Williams), <b>International Journal of Number Theory</b> 9 (2013), 1313–1349.</li>
+      <li><span class="num">16.</span> <cite>The odd moments of ranks and cranks</cite> (with George Andrews and Song Heng Chan), <b>Journal of Combinatorial Theory, Series A</b> 120 (2013), 77–91.</li>
+    </ul>
+
+    <h3 id="y2012">2012</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">15.</span> <cite>Partition identities from third and sixth order mock theta functions</cite> (with Youn-Seo Choi), <b>European Journal of Combinatorics</b> 33 (2012), 1739–1754.</li>
+      <li><span class="num">14.</span> <cite>On Partition congruences for overcubic partition pairs</cite>, <b>Communications of the Korean Mathematical Society</b> 27 (2012), 477–482.</li>
+      <li><span class="num">13.</span> <cite>On the number of partitions of n into k different parts</cite>, <b>Journal of Number Theory</b> 132 (2012), 1306–1313.</li>
+      <li><span class="num">12.</span> <cite>Periodicity of signs of Fourier coefficients of eta quotients</cite>, <b>Journal of Mathematical Analysis and Applications</b> 385 (2012), 998–1004.</li>
+    </ul>
+
+    <h3 id="y2011">2011</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">11.</span> <cite>Asymptotic expansions of certain partial theta functions</cite> (with Bruce Berndt), <b>Proceedings of the American Mathematical Society</b> 139 (2011), 3779–3789.</li>
+      <li><span class="num">10.</span> <cite>Partition Statistics for cubic partition pairs</cite>, <b>The Electronic Journal of Combinatorics</b> 18 (2011), P128.</li>
+      <li><span class="num">9.</span> <cite>Overpartition pairs modulo powers of 2</cite>, <b>Discrete Mathematics</b> 311 (2011), 835–840.</li>
+      <li><span class="num">8.</span> <cite>A crank analog on a certain kind of partition function arising from the cubic continued fraction</cite>, <b>Acta Arithmetica</b> 148 (2011), 1–19.</li>
+    </ul>
+
+    <h3 id="y2010">2010</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">7.</span> <cite>The overcubic partition function mod 3</cite>, <b>Proceedings of Ramanujan Rediscovered 2009</b>, 14 (2010), 157–163.</li>
+      <li><span class="num">6.</span> <cite>On the subpartitions of the ordinary partitions</cite>, <b>The Ramanujan Journal</b> 23 (2010), 159–167.</li>
+      <li><span class="num">5.</span> <cite>Ramanujan's lost notebook: Combinatorial proof of identities associated with Heine's transformation or partial theta functions</cite> (with Bruce Berndt and Ae Ja Yee), <b>Journal of Combinatorial Theory, Series A</b> 117 (2010), 957–973.</li>
+      <li><span class="num">4.</span> <cite>Combinatorial proofs of certain identities involving partial theta functions</cite>, <b>International Journal of Number Theory</b> 6 (2010), 1–12.</li>
+      <li><span class="num">3.</span> <cite>On inequalities and linear relations for 7-core partitions</cite>, <b>Discrete Mathematics</b> 310 (2010), 861–868.</li>
+    </ul>
+
+    <h3 id="y2009">2009</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">2.</span> <cite>A short note on the overpartition function</cite>, <b>Discrete Mathematics</b> 309 (2009), 2528–2532.</li>
+    </ul>
+
+    <h3 id="y2008">2008</h3>
+    <ul class="pubs" role="list">
+      <li><span class="num">1.</span> <cite>The overpartition function modulo 128</cite>, <b>Integers</b> 8 (2008), A #38.</li>
+    </ul>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Byungchan Kim, School of Natural Sciences, Seoul National University of Science and Technology</p>
+  </div>
+</footer>
+
+</body>
+</html>
