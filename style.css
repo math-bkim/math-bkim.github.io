@@ -299,6 +299,11 @@ cite {
   font-size: 1.1rem;
 }
 
+/* 소속의 각 줄. br 대신 블록으로 줄을 나눈다. */
+.affiliation > span {
+  display: block;
+}
+
 /* 그림은 세로로 길어서 너비를 제한한다. 이 값을 키우면 그림 전체가 커진다. */
 .home-figure {
   width: 100%;

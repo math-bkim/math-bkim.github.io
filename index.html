@@ -40,10 +40,11 @@
 
     <div class="home-text">
       <h1>Byungchan Kim</h1>
+      <!-- 줄바꿈에 br을 쓰면 VoiceOver가 br마다 빈 항목으로 멈추므로, 줄마다 span으로 싸고 style.css에서 블록으로 만든다. -->
       <p class="affiliation">
-        Professor<br>
-        <a href="https://liberal.seoultech.ac.kr/">School of Natural Sciences</a><br>
-        <a href="https://www.seoultech.ac.kr/">Seoul National University of Science and Technology</a>
+        <span>Professor</span>
+        <span><a href="https://liberal.seoultech.ac.kr/">School of Natural Sciences</a></span>
+        <span><a href="https://www.seoultech.ac.kr/">Seoul National University of Science and Technology</a></span>
       </p>
 
       <h2>Research Interests</h2>
@@ -62,7 +63,7 @@
       스크린리더가 그림을 건너뛰게 하려면 svg의 role과 aria-label을 지우고 aria-hidden="true"를 넣는다.
     -->
     <figure class="home-figure">
-      <svg class="diagram" role="img" aria-label="Sylvester's bijection shown with three Young diagrams, from top to bottom: the partition 7 + 5 + 3 + 3 + 1 into odd parts; the same rows centered on a vertical axis; and the partition 8 + 6 + 4 + 1 into distinct parts. The 8 cells that become the largest part, 8, are highlighted in each diagram." viewBox="0 0 352 732" xmlns="http://www.w3.org/2000/svg">
+      <svg class="diagram" role="img" aria-label="Young diagrams describing Sylvester's bijection" viewBox="0 0 352 732" xmlns="http://www.w3.org/2000/svg">
         <!-- 위: 홀수 부분으로의 분할 7 + 5 + 3 + 3 + 1 -->
         <g>
           <rect class="cell" x="3" y="3" width="38" height="38" rx="4"/>
