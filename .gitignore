@@ -1,6 +1,8 @@
 .DS_Store
 .claude/
+CLAUDE.md
 _content/
+cv/
 ans.txt
 
 # 파이썬을 실행할 때 생기는 것
